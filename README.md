@@ -2,7 +2,9 @@
 
 <img align="right" src="https://komarev.com/ghpvc/?username=llitgq&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" />
 
-Java / Frontend / ETL veteran turned **AI Agent Wrangler** 🤖
+<!-- splash:start -->
+Java / Frontend / ETL veteran turned AI Agent Wrangler
+<!-- splash:end -->
 
 Currently "retired" and looking for my next **Full-Stack Developer** gig 🚀
 
@@ -17,6 +19,10 @@ If you need someone who can code and make AI do the boring stuff — let's talk 
 - 💬 Ask me about **Java**, **React**, **ETL pipelines**, or **making AI do your laundry**
 - ⚡ Fun fact: I once automated an entire data pipeline and nobody noticed until it broke
 - 🎯 **Open to FDE opportunities** — [Email me](mailto:llitgq@gmail.com) if you have something interesting
+
+<!-- quote:start -->
+I once automated an entire data pipeline and nobody noticed until it broke
+<!-- quote:end -->
 
 ---
 
