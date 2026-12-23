@@ -1,4 +1,4 @@
-<a id="en"></a>
+<a name="en"></a>
 
 **English** | [中文](#zh)
 
@@ -77,7 +77,7 @@ If you need someone who can code and make AI do the boring stuff — let's talk 
 
 ---
 
-<a id="zh"></a>
+<a name="zh"></a>
 
 [English](#en) | **中文**
 
